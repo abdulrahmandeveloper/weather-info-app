@@ -57,13 +57,11 @@ export const getHours = function (timeUnix, timezone) {
 };
 
 export const mps_to_kms = (mps) => {
-  const mph = mps * 3600;
-  return mph / 1000; //returns kilometer per hour
+  return mps * 3.6; // 1 m/s = 3.6 km/h
 };
 
 export const kms_to_mps = (kmh) => {
-  const milePerHour = kmh * 1.37;
-  return milePerH / 3600, milePerHour;
+  return kmh / 3.6; // 1 km/h = 1/3.6 m/s
 };
 
 const airQualityLevels = {
